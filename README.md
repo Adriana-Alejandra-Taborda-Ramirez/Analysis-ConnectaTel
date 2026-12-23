@@ -88,8 +88,8 @@ El análisis se desarrolla en Python y utiliza herramientas para la manipulació
 
 Para reproducir el análisis desde cero, sigue estos pasos:
 
-1. **Obtener los datos:** disponer de los datasets originales `Users` y `Usage`.
-2. **Cargar los archivos:** importar ambos conjuntos de datos en el entorno de Python.
+1. **Obtener los datos:** disponer de los datasets originales `Users`, `Usage` y ´plans´.
+2. **Cargar los archivos:** importar los conjuntos de datos en el entorno de Python.
 3. **Explorar la información:** revisar la estructura, dimensiones, tipos de datos y calidad de los registros.
 4. **Preparar los datos:** aplicar los tratamientos de valores faltantes, centinelas, fechas y demás inconsistencias identificadas.
 5. **Realizar el EDA:** ejecutar los análisis estadísticos y las visualizaciones para comprender los patrones de consumo.
